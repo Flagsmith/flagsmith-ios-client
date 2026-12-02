@@ -13,7 +13,7 @@ jobs:
         # Current list here: https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#choosing-github-hosted-runners
         runs-on: macOS-latest
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
             - name: Check for FLAGSMITH_TEST_API_KEY
               run: |
                 if [ -z "$FLAGSMITH_TEST_API_KEY" ]; then
@@ -31,7 +31,7 @@ jobs:
     swift-lint:
         runs-on: ubuntu-latest
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
             - name: Check for FLAGSMITH_TEST_API_KEY
               run: |
                 if [ -z "$FLAGSMITH_TEST_API_KEY" ]; then
@@ -42,7 +42,7 @@ jobs:
                 FLAGSMITH_TEST_API_KEY: ${{ secrets.FLAGSMITH_TEST_API_KEY }}
 
             - name: Run SwiftLint
-              uses: norio-nomura/action-swiftlint@3.2.1
+              uses: norio-nomura/action-swiftlint@9f4dcd7fd46b4e75d7935cf2f4df406d5cae3684 # 3.2.1
               # TODO: enable these settings:
               # env:
               #     DIFF_BASE: ${{ github.base_ref }}
