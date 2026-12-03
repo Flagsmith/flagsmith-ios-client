@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.13.2](https://github.com/Flagsmith/flagsmith-ios-client/compare/v3.13.1...v3.13.2) (2026-12-03)
+
+
+### CI
+
+* Add explicit GITHUB_TOKEN permissions to pull request workflow ([#140](https://github.com/Flagsmith/flagsmith-ios-client/issues/140)) ([46e19d7](https://github.com/Flagsmith/flagsmith-ios-client/commit/46e19d7626982fbdf8a507ebda0c368d80c846c6))
+* Pin GitHub Actions to commit SHAs ([#138](https://github.com/Flagsmith/flagsmith-ios-client/issues/138)) ([206b54e](https://github.com/Flagsmith/flagsmith-ios-client/commit/206b54e4df3a9eb4f60f8e86de940550beab0be8))
+
 ## [3.13.1](https://github.com/Flagsmith/flagsmith-ios-client/compare/v3.13.0...v3.13.1) (2026-11-30)
 
 
