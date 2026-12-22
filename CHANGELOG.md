@@ -1,5 +1,21 @@
 # Changelog
 
+## [3.13.2](https://github.com/Flagsmith/flagsmith-ios-client/compare/v3.13.1...v3.13.2) (2026-12-22)
+
+
+### CI
+
+* Add explicit GITHUB_TOKEN permissions to pull request workflow ([#140](https://github.com/Flagsmith/flagsmith-ios-client/issues/140)) ([46e19d7](https://github.com/Flagsmith/flagsmith-ios-client/commit/46e19d7626982fbdf8a507ebda0c368d80c846c6))
+* Pin GitHub Actions to commit SHAs ([#138](https://github.com/Flagsmith/flagsmith-ios-client/issues/138)) ([206b54e](https://github.com/Flagsmith/flagsmith-ios-client/commit/206b54e4df3a9eb4f60f8e86de940550beab0be8))
+* Update sdk-spec to v0.10.1 ([#141](https://github.com/Flagsmith/flagsmith-ios-client/issues/141)) ([846a969](https://github.com/Flagsmith/flagsmith-ios-client/commit/846a96999275c927fbcc62f9d446e9c42196eda7))
+
+
+### Dependency Updates
+
+* Pin dependencies ([#143](https://github.com/Flagsmith/flagsmith-ios-client/issues/143)) ([1b84dfe](https://github.com/Flagsmith/flagsmith-ios-client/commit/1b84dfe259bd1302b9b88ab26ad55f4621699c59))
+* Update actions/checkout action to v7 ([#119](https://github.com/Flagsmith/flagsmith-ios-client/issues/119)) ([1c3e14b](https://github.com/Flagsmith/flagsmith-ios-client/commit/1c3e14bd24d4c15dcf77acd3ace132bb1834884f))
+* Update dependency realm/SwiftLint to from: "0.65.1" ([#116](https://github.com/Flagsmith/flagsmith-ios-client/issues/116)) ([7bd8a4f](https://github.com/Flagsmith/flagsmith-ios-client/commit/7bd8a4f4091255af278ff008596b4f97a0939db3))
+
 ## [3.13.1](https://github.com/Flagsmith/flagsmith-ios-client/compare/v3.13.0...v3.13.1) (2026-11-30)
 
 
