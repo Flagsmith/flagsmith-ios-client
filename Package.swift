@@ -9,7 +9,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/realm/SwiftLint.git", from: "0.65.1"),
-        .package(url: "https://github.com/nicklockwood/SwiftFormat", from: "0.53.8")
+        .package(url: "https://github.com/nicklockwood/SwiftFormat", from: "0.64.8")
     ],
     targets: [
         .target(
